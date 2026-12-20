@@ -1,0 +1,2 @@
+{"name":"مطبخي","short_name":"مطبخي","lang":"ar","dir":"rtl","start_url":"./","scope":"./","display":"standalone","background_color":"#f1dbbc","theme_color":"#4a2810",
+"icons":[{"src":"icons/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icons/icon-512.png","sizes":"512x512","type":"image/png"},{"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
